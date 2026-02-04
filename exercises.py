@@ -134,3 +134,32 @@ def sum_to(n):
 
 
 print('Exercise 5:', sum_to(6))
+
+
+# Exercise 6: Find the Largest Number
+#
+# Write a function named `largest` that takes three integers as arguments and returns the largest of them.
+#
+# Examples:
+# largest(1, 2, 3) should return 3.
+# largest(10, 4, 2) should return 10.
+#
+# Define your function and test it with different inputs.
+
+
+def largest(n1,n2,n3):
+
+    if not isinstance(n1, int) or not isinstance(n2, int) or not isinstance(n3, int):
+        raise TypeError("Values must be integers.")
+
+    if n1>=n2 and n1>=n3:
+        return n1
+    
+    if n2>=n1 and n2>=n3:
+        return n2
+    
+
+    return n3
+ 
+
+print('Exercise 6:', largest(1, 2, 3))
